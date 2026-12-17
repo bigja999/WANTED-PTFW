@@ -30,6 +30,9 @@
  - 길거리 : https://pin.it/3CdOxOnpR
 - AOS 공식 사이트 : https://michalsnik.github.io/aos/
 
+4. 배포 주소
+- GitHub : https://bigja999.github.io/WANTED-PTFW/
+
 [AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude,
 Gemini, Copilot 등)를 사용하지 않고 직접 작성했습니다.
