@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WANTED</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">★ WANTED</div>
+
+            <button class="menu-toggle" id="menuToggle" type="button">
+                ☰
+            </button>
+
+            <ul class="menu">
+                <li><button class="menu-button" id="homeButton">Home</button></li>
+                <li><button class="menu-button" id="aboutButton">About</button></li>
+                <li><button class="menu-button" id="skillsButton">Skills</button></li>
+                <li><button class="menu-button" id="projectsButton">Projects</button></li>
+                <li><button class="menu-button" id="contactButton">Contact</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="left">
+            <section id="Home">
+                <h1>WANTED</h1>
+                <p>★ DEAD OR ALIVE ★</p>
+                <img src="images/face.jpg" alt="김지안사진">
+                <h2>KIM JEEAN</h2>
+                <p>데이터클라우드학과</p>
+                <h2 class="reward">REWARD</h2>
+                <p>너무 빨리 성장하여 위험 인물</p>
+            </section>
+
+            <section id="Projects" data-aos="fade">
+                <h2>★ PROJECTS</h2>
+                <div class="works">
+                    <div class="work">
+                        <img src="images/tossproject.png" alt="토스 비즈니스 클론 코딩">
+                        <h3># 01</h3>
+                        <p>토스 비즈니스 클론 코딩</p>
+                    </div>
+
+                    <div class="work">
+                        <img src="images/data.png" alt="사용자 행동 데이터 시각화">
+                        <h3># 02</h3>
+                        <p>사용자 행동 데이터 분석 및 시각화 프로젝트</p>
+                    </div>
+
+                    <div class="work">
+                        <img src="images/harry.png" alt="해리포터 배틀 게임">
+                        <h3># 03</h3>
+                        <p>해리포터 배틀 게임</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="right">
+            <div class="top">
+                <div class="memo">
+                    <h2>★ 수배 사유</h2>
+                    <p>끊임없이 새로운 것을 배우고<br>무섭게 성장하여 관찰 필요</p>
+                </div>
+                <img class="west" src="images/west.jpeg" alt="길거리 풍경">
+            </div>
+
+            <div class="folder">
+                <div class="tabs">
+                    <button class="tab active" id="aboutTab">PROFILE</button>
+                    <button class="tab" id="skillsTab">SKILLS</button>
+                </div>
+
+                <section class="info active" id="About">
+                    <p>이름 : 김지안</p>
+                    <p>전공 : 데이터클라우드학과</p>
+                    <p>관심 분야 : 데이터 분석</p>
+                    <p>목표 : 데이터 분석가</p>
+                </section>
+
+                <section class="info" id="Skills">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+                    <p>Python</p>
+                </section>
+            </div>
+
+            <section id="Contact">
+                <h2>★ CONTACT</h2>
+                <p>해당 인물에 대한 제보</p>
+                <p>Email : samyookuniv36@gmail.com</p>
+            </section>
+        </div>
+    </main>
+
+    <footer id="Footer">
+        <p>★ WANTED PORTFOLIO ★</p>
+        <p> 2025101317 KIM JEEAN</p>
+    </footer>
+
+    <div class="modal" id="Modal">
+        <div class="modal-box">
+            <button class="close">X</button>
+            <div class="modal-content"></div>
+        </div>
+    </div>
+</body>
+</html>
